@@ -1,4 +1,4 @@
-/* Codename Hennur landing page: behaviour.
+/* Purva Horizon landing page: behaviour.
  * Lead forms, enquiry popup (auto + on click, intent-aware), gated floor plans,
  * hero slider, lightbox, WhatsApp, mobile action bar, dataLayer events (no PII).
  */
@@ -260,10 +260,10 @@
     var leadId = newLeadId();
     var payload = {
       lead_id: leadId,
-      project: "Purva Codename Hennur",
+      project: "Purva Horizon",
       developer: "Puravankara",
       location: "Off Outer Ring Road, Hennur, North Bengaluru",
-      source: "Website - Codename Hennur landing page",
+      source: "Website - Purva Horizon landing page",
       name: v.name.replace(/\s+/g, " "),
       phone: v.cc + v.digits,
       email: v.email,
@@ -339,8 +339,8 @@
     var h = document.createElement("h4"); h.textContent = "Thank you, " + first + ".";
     var p = document.createElement("p");
     p.textContent = repeat
-      ? "We already have your enquiry for this number, so there's no need to submit again. The Codename Hennur sales team will be in touch."
-      : "We've received your details. The Codename Hennur sales team will contact you shortly.";
+      ? "We already have your enquiry for this number, so there's no need to submit again. The Purva Horizon sales team will be in touch."
+      : "We've received your details. The Purva Horizon sales team will contact you shortly.";
     box.appendChild(tick); box.appendChild(h); box.appendChild(p);
     if (intent === "floor_plan" && plans.length) {
       var b = document.createElement("button"); b.type = "button"; b.className = "btn btn-dark"; b.textContent = "View floor plans";
@@ -495,7 +495,7 @@
     if (!mainThumb || !id) return;
     var f = document.createElement("iframe");
     f.src = "https://www.youtube.com/embed/" + id + "?autoplay=1&rel=0&modestbranding=1&playsinline=1";
-    f.title = (title || "Codename Hennur") + " video";
+    f.title = (title || "Purva Horizon") + " video";
     f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
     f.setAttribute("allowfullscreen", "");
     f.referrerPolicy = "strict-origin-when-cross-origin";

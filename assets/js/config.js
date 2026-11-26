@@ -1,5 +1,5 @@
 /*
- * Codename Hennur (off Outer Ring Road, Hennur, Bengaluru) landing page: deployment configuration.
+ * Purva Horizon (off Outer Ring Road, Hennur, Bengaluru) landing page: deployment configuration.
  * Everything that differs between preview and production lives here.
  * Nothing secret belongs in this file: it is shipped to the browser.
  */
@@ -29,7 +29,7 @@ window.SS_CONFIG = {
 
   /* WhatsApp number, digits only with country code (e.g. "919876543210"). WhatsApp buttons stay hidden until set. */
   whatsappNumber: "",
-  whatsappMessage: "Hi, I'm interested in Codename Hennur, off Outer Ring Road. Please share the price sheet and floor plans.",
+  whatsappMessage: "Hi, I'm interested in Purva Horizon, off Outer Ring Road. Please share the price sheet and floor plans.",
 
   /* Auto-open the enquiry popup after this many seconds, or at 50% scroll if that comes first (once per session, never after a form is started). 0 disables. */
   popupDelaySeconds: 30,
@@ -41,7 +41,7 @@ window.SS_CONFIG = {
   agentRera: "",
 
   /* Named in the consent line: who will contact the enquirer. Confirm before launch. */
-  consentEntity: "the Codename Hennur sales team and its authorised channel partners",
+  consentEntity: "the Purva Horizon sales team and its authorised channel partners",
 
   siteUrl: "https://www.purvacodenamehennur.in/",
   privacyUrl: "privacy.html"
